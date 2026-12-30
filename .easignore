@@ -1,0 +1,37 @@
+node_modules/
+.expo/
+dist/
+coverage/
+ios/
+android/
+*.log
+.DS_Store
+.env*
+!.env.example
+*.p8
+*.p12
+*.mobileprovision
+*.tsbuildinfo
+expo-env.d.ts
+credentials.json
+*.pem
+*.key
+*.cer
+*.pfx
+*.keystore
+*.jks
+*.env
+
+# Build only the mobile application.
+# The EAS Git archiver tests the literal ".git" path before copying metadata.
+.git
+.codex/
+AGENTS.md
+server/
+tests/
+docs/
+README.md
+hosting/
+scripts/build-hosting.js
+deploy.tar.gz
+scripts/deploy-hosting.js

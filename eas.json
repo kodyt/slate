@@ -1,0 +1,25 @@
+{
+  "cli": {
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "simulator": {
+      "distribution": "internal",
+      "environment": "development",
+      "env": { "SLATE_SIMULATOR": "1" },
+      "ios": { "simulator": true, "buildConfiguration": "Release", "image": "sdk-58" }
+    },
+    "production": {
+      "distribution": "store",
+      "environment": "production",
+      "env": { "SLATE_RELEASE": "1" },
+      "autoIncrement": true,
+      "ios": { "buildConfiguration": "Release", "image": "sdk-58" }
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": { "ascAppId": "6853177635", "appleTeamId": "LJ26R8H763" }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Slate",
+    "slug": "slate",
+    "scheme": "slate",
+    "version": "0.2.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0B0D10",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-notifications",
+        {
+          "enableRemoteNotifications": false
+        }
+      ]
+    ],
+    "icon": "./assets/icon.png",
+    "ios": {
+      "supportsTablet": false
+    },
+    "extra": {
+      "eas": {
+        "projectId": "a3babfaa-0348-4ccc-843a-c8a21a12e4c7"
+      }
+    },
+    "owner": "kt-2102",
+    "platforms": [
+      "ios"
+    ]
+  }
+}

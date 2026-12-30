@@ -1,0 +1,53 @@
+{
+  "name": "slate",
+  "version": "0.2.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "ios": "expo start --ios",
+    "test": "tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src server tests scripts app.config.js",
+    "server": "tsx server/index.ts",
+    "validate:nba": "tsx server/validate.ts",
+    "release:check": "node scripts/release-config.js",
+    "hosting:build": "node scripts/build-hosting.js",
+    "hosting:deploy": "node scripts/deploy-hosting.js"
+  },
+  "dependencies": {
+    "@expo/ui": "~58.2.0",
+    "@expo/vector-icons": "^15.0.2",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-native-community/datetimepicker": "9.2.1",
+    "@tanstack/react-query": "^5.90.0",
+    "expo": "~58.1.4",
+    "expo-constants": "~58.0.16",
+    "expo-font": "~58.0.12",
+    "expo-haptics": "~58.0.8",
+    "expo-linking": "~58.0.17",
+    "expo-notifications": "~58.1.12",
+    "expo-router": "~58.1.1",
+    "expo-status-bar": "~58.0.6",
+    "expo-symbols": "~58.0.5",
+    "expo-system-ui": "~58.0.7",
+    "expo-widgets": "~58.0.35",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-screens": "~4.31.0",
+    "react-native-svg": "15.16.0",
+    "react-native-web": "~0.21.4",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "~19.3.0",
+    "esbuild": "0.28.2",
+    "eslint": "^9.39.0",
+    "eslint-config-expo": "~58.0.4",
+    "tsx": "^4.20.0",
+    "typescript": "~6.0.3"
+  }
+}

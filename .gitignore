@@ -1,0 +1,26 @@
+node_modules/
+.expo/
+dist/
+coverage/
+ios/
+android/
+*.log
+.DS_Store
+.env*
+!.env.example
+*.p8
+*.p12
+*.mobileprovision
+*.tsbuildinfo
+expo-env.d.ts
+credentials.json
+*.pem
+*.key
+*.cer
+*.pfx
+*.keystore
+*.jks
+*.env
+
+# EAS dry runs can contain the runtime manifest.
+deploy.tar.gz
